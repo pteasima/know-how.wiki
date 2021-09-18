@@ -1,1 +1,1 @@
-[complier flags for XCode concurrency warnings: `-Xfrontend -warn-concurrency -Xfrontend -enable-actor-data-race-checks`](https://twitter.com/olebegemann/status/1421144304127463427)
+[complier flags for XCode concurrency warnings:](https://twitter.com/olebegemann/status/1421144304127463427)  `-Xfrontend -warn-concurrency -Xfrontend -enable-actor-data-race-checks`
