@@ -1,0 +1,1 @@
+[Converting between String and Data in Swift like a non-optional boss](https://twitter.com/johnsundell/status/1117812175593197568?lang=en)
